@@ -1,0 +1,26 @@
+THE TOP SLIVER — credits for third-party material
+
+MAP DATA
+- Elevation: AWS Terrain Tiles (Mapzen/Tilezen terrarium), derived from SRTM, GMTED2010, ETOPO1 and others. Free to use with attribution. https://registry.opendata.aws/terrain-tiles/
+- Imagery: Sentinel-2 cloudless 2016 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0. https://s2maps.eu
+  Download log: raw/manifest.jsonl. No borders are drawn.
+
+PHOTOGRAPHS (Wikimedia Commons; download log assets/photos/SOURCES.json)
+- Tropheus — Thomas Ernst — Public domain — https://commons.wikimedia.org/wiki/File:Tropheus.jpg
+- Cyprichromis kitumba — Mario Rubio García — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cyprichromis_kitumba.jpg
+- Julidochromis regani — Regani — Public domain — https://commons.wikimedia.org/wiki/File:Julidochromis_regani.jpg
+- Altolamprologus calvus — 5snake5 — CC0 — https://commons.wikimedia.org/wiki/File:Altolamprologus_calvus_-_Perlhuhn-Buntbarsch.jpg
+- Neolamprologus multifasciatus — Richard Andre Ingebrigtsen, Department of Aquatic Biosciences, University of Tromsø — Public domain — https://commons.wikimedia.org/wiki/File:Neolamprologus_multifasciatus_3.jpg
+  (Photos are cropped to fit the printed frames.)
+
+FONTS (SIL Open Font License 1.1, files in fonts/)
+- Fredoka, Inter, Barlow Condensed — Google Fonts
+
+VOICE
+- Narration synthesized with Kokoro TTS (kokoro-onnx, voice bf_emma), Apache-2.0 model.
+
+MUSIC
+- Original score, played with sampled instruments:
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+SOUND EFFECTS
+- All foley synthesized in code (mix.py).

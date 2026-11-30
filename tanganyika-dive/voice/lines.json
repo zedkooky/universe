@@ -1,0 +1,78 @@
+[
+ {
+  "id": "v01",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "Lake Tanganyika. Six hundred and seventy-six kilometres of water, deep in the African Rift.",
+  "sub": "Lake Tanganyika. 676 km of water, deep in the African Rift.",
+  "asr": "Lake Tanganyaka. 676 km of water, deep in the African Rift."
+ },
+ {
+  "id": "v02",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "It plunges almost one and a half kilometres down,",
+  "sub": "It plunges almost 1.5 km down,",
+  "asr": "It plunges almost one and a half kilometers down,"
+ },
+ {
+  "id": "v03",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "but only the top hundred metres or so holds oxygen.",
+  "sub": "but only the top 100 metres or so holds oxygen.",
+  "asr": "but only the top 100 meters or so holds oxygen."
+ },
+ {
+  "id": "v04",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "Into that bright sliver crowd more than two hundred and fifty kinds of cichlid,",
+  "sub": "Into that bright sliver crowd 250+ kinds of cichlid,",
+  "asr": "Into that bright sliver crowd more than 250 kinds of sichlid,"
+ },
+ {
+  "id": "v05",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "and almost all of them live nowhere else.",
+  "sub": "and almost all of them live nowhere else."
+ },
+ {
+  "id": "v06",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "So you strap on a tank. How deep should you go?",
+  "sub": "So you strap on a tank. How deep should you go?"
+ },
+ {
+  "id": "v07",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "Ten metres down, every breath uses twice the air. At forty metres, five times.",
+  "sub": "10 m down, every breath uses twice the air. At 40 m, five times.",
+  "asr": "10 meters down, every breath uses twice the air. At 40 meters, five times."
+ },
+ {
+  "id": "v08",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "The deepest divers turn back first, while the shallow ones keep exploring.",
+  "sub": "The deepest divers turn back first, while the shallow ones keep exploring."
+ },
+ {
+  "id": "v09",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "Sixty minutes of air at five metres. Eighteen at forty.",
+  "sub": "60 minutes of air at 5 m. 18 at 40 m.",
+  "asr": "60 minutes of air at 5 meters. 18 at 40."
+ },
+ {
+  "id": "v10",
+  "voice": "bf_emma",
+  "speed": 0.92,
+  "text": "Stay in the sliver. That's where the fish are, and where your air lasts.",
+  "sub": "Stay in the sliver. That's where the fish are, and where your air lasts."
+ }
+]
